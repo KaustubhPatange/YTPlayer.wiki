@@ -38,4 +38,9 @@ I purchased premium content from your app but it's still not activated yet!
 Account key: _paste-unique-key-here_
 ```
 * Now Attach payment details from PayPal or if you used Razorpay attach file from sdcard > YTplayer > payment_detail.json
-* I will quickly reply you as I see your email (if a verified purchase) and then your premium will be automatically activated in app.
+* I will quickly reply you as I see your email (if a verified purchase). Now again click on Purchase button in App and you will notice your premium content is activated!
+
+### Q. App uninstalled, premium gone
+
+Not to worry since all order details are stored online you can easily regain access to premium content.
+* Go to Library > Buy YTPlayer Pro > Get Premium & in new activity click on Purchase button. Make sure to login using same account you used to buy premium content. Your premium content will be activated!
