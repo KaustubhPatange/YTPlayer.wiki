@@ -11,7 +11,7 @@ As you might know **YTPlayer** uses [YouTube Data Api](https://developers.google
 # How to pay?
 * In app you will see a card in **Library** section saying _**Buy YTPlayer Pro**_, just click on it and press purchase.
 * The app will then ask you to select a google account (remember this account info will be used to verify existing purchase of premium content).
-* Now you have to select a payment gateway. As per my choice it is recommended to select **Razorpay** gateway since it's secure and you can also pay from your Debit/Credit card. (_This does not mean that Paypal is not secure, it is but I've a greater experience with Razorpay over Paypal. After all it's all your choice!)_
+* Now you have to select a payment gateway. As of now there are two payment models PayPal and Razorpay, you can choose between any of them.
 * Complete the purchase and Hurray you've unlocked premium content. The app will then tell you to restart it in order to take effect!
 
 Note: All your payment are processed anonymously. Nothing other than order details are stored online!
