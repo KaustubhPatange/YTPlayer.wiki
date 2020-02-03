@@ -1,3 +1,5 @@
+**_There is some problem with this payment. Will fix it soon, till then PayMe app is retained_**
+
 _Before purchasing YTPlayer premium content, make sure you connect to a good wifi bandwidth router._
 
 The purchasing procedure is simple and easy to understand. Still, if you've any problem or difficulty feel free to contact me over [email](mailto:developerkp16@gmail.com).
