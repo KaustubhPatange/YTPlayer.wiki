@@ -1,3 +1,5 @@
+**_To pay using G-Pay follow this [guide](https://github.com/KaustubhPatange/YTPlayer/wiki/GPay-Payment-Flow)_**
+
 Starting from YTPlayer version 1.4 there are some limitation on usage of YTPlayer which includes
 * _Ads & Pop-ups_
 * _Equalizer effects disabled_
@@ -11,7 +13,7 @@ As you might know **YTPlayer** uses [YouTube Data Api](https://developers.google
 # How to pay?
 * In app you will see a card in **Library** section saying _**Buy YTPlayer Pro**_, just click on it and press purchase.
 * The app will then ask you to select a google account (remember this account info will be used to verify existing purchase of premium content).
-* Now you have to select a payment gateway. As of now there are two payment models PayPal and Razorpay, you can choose between any of them.
+* Now you have to select a payment gateway. As of now there are two payment models PayPal and Google Pay, you can choose between any of them.
 * Complete the purchase and Hurray you've unlocked premium content. The app will then tell you to restart it in order to take effect!
 
 Note: All your payment are processed anonymously. Nothing other than order details are stored online!
@@ -37,7 +39,7 @@ Message:
 I purchased premium content from your app but it's still not activated yet!
 Account key: _paste-unique-key-here_
 ```
-* Now Attach payment details from PayPal or if you used Razorpay attach file from sdcard > YTplayer > payment_detail.json
+* Now Attach payment details from PayPal or if you used Google Pay attach file from sdcard > YTplayer > purchase_premium_idnumber.json
 * I will quickly reply you as I see your email (if a verified purchase). Now again click on Purchase button in App and you will notice your premium content is activated!
 
 ### Q. App uninstalled, premium gone
